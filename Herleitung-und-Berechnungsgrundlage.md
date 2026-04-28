@@ -32,9 +32,9 @@ q_1 = \alpha \cdot(T_2 - T_1)
 ```math 
 q_2 = \alpha \cdot(T_1 - T_2)
 ```
-Der Wärmestrom ($q_1$) am Punkt 1 wird berechnet, indem der Temperaturunterschied zwischen Punkt 1 und Punkt 2 im Zusammenhang mit dem Faktor $\alpha$ berechnet wird. Für den Punkt 2 wird das ganze umgekehrt betrachtet, da aus Sicht des Punktes Zwei der Temperaturunterschied von p1 zu p2 betrachtet wird. Ein positiver Wärmestrom $q$ bedeutet dass Wärme von einem Punkt "wegfließt". Ein negativer Wärmestrom $q$ bedeutet, dass ein Punkt "Wärme erhält". Ist Punkt 1 wärmer als Punkt 2 "strömt" Wärme von p1 zu p2, so dass der Wärmestrom $q_1$ ein positives Ergebnis und $q_2$ ein gleichgroßes negatives Ergebnis erhält.<br>
+Der Wärmestrom ($q_1$) am Punkt 1 wird berechnet, indem der Temperaturunterschied zwischen Punkt p2 und Punkt p1 im Zusammenhang mit dem Faktor $\alpha$ berechnet wird. Für den Punkt 2 wird das ganze umgekehrt betrachtet, da aus Sicht des Punktes Zwei der Temperaturunterschied von p1 zu p2 betrachtet wird. Ein positiver Wärmestrom $q$ bedeutet dass Wärme von einem Punkt "wegfließt". Ein negativer Wärmestrom $q$ bedeutet, dass ein Punkt "Wärme erhält". Ist Punkt 1 wärmer als Punkt 2 "strömt" Wärme von p1 zu p2, so dass der Wärmestrom $q_1$ ein positives Ergebnis und $q_2$ ein gleichgroßes negatives Ergebnis erhält.<br>
 
-Für die weitere Berechnung werden die Gleichen in der Matrizenschreibweise geschrieben. Die Matrixschreibweise vereinfacht die zwei Gleichungen zu einer und ermöglicht es uns bei komplexeren System weitere Gleichungen mit aufzunehmen: <br>
+Für die weitere Berechnung werden die Gleichungen in der Matrizenschreibweise geschrieben. Die Matrixschreibweise vereinfacht die zwei Gleichungen zu einer und ermöglicht es uns bei komplexeren System weitere Gleichungen mit aufzunehmen: <br>
 ```math
 \begin{Bmatrix} q_1 \\ q_2 \end{Bmatrix} = \alpha \cdot\begin{bmatrix} 1 & -1 \\ -1 & 1 \end{bmatrix} \cdot\begin{Bmatrix} T_1 \\ T_2 \end{Bmatrix}
 ```
