@@ -164,6 +164,7 @@ Nun ist die Matrix für ein Element aufgestellt. Würden wir die Matrix nun für
 \cdot
 \begin{Bmatrix} T_1 \\ T_2 \\ T_3 \\ T_4 \\ T_5 \\ T_6 \end{Bmatrix}
 ```
+Daher hier ein Foto der Gleichung: <br>
 <img width="1105" height="211" alt="grafik" src="https://github.com/user-attachments/assets/75d30c6d-3594-4d50-992b-ca77b45010fd" />
 
 Zu erkennen ist, dass die Matrix immer die Dimension der Anzahl der Punkte annimmt. In unserem Beispiel waren es 6, aber in tatsächlichen Wärmebrücken können es mehrere 10.000 Punkte sein. Die Matrix wird dementsprechend groß und komplex. Beim genauen hinschauen ist jedoch zu erkennen, dass es viele Nullen in der Matrix gibt. Diese sind immer an Stellen, an denen ein Punkt nicht mit einem benachbarten Punkt verbunden ist. Da ein Punkt typischerweise nur mit 2-6 Nachbarn verbunden ist, sind pro Reihe der Matrix nicht 10.000 Werte eingetragen, sondern nur 6 die für uns relevant sind! Das erleichert uns das Leben und die Berechnung enorm. Zum Zeitpunkt als ich das Program geschrieben habe, wusste ich noch nicht, dass so eine Matrix Sparse-Matrix oder dünnbesetzte Matrix heißt und habe meine eigene Logik dazu geschrieben. Sie funktioniert und ist für mich logisch, jedoch weiß ich nicht ob sie den allgemeinen mathematischen Berechnungsgrundlagen von dünnbesetzten Matrizen folgt.
