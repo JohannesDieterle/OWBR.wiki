@@ -2,12 +2,14 @@
 Das Programm basiert grundsätzlich auf der Wärmeleitungsgleichung.
 Eine einfache Schreibweise der Gleichung ist:
 
-$\frac{\partial T}{\partial t} - \alpha \Delta T = 0$
+```math
+\frac{\partial T}{\partial t} - \alpha \Delta T = 0
+```
 
 Das ganze kann für die Berechnung der Wärmebrücken nocheinmal vereinfacht werden, da bei den Wärmebrücken nach ISO 10211 keine zeitliche Veränderung betrachtet wird. Das System wird so betrachtet, als würden die Randbedingungen "unendlich" lange unverändert anliegen. Somit kann die Formel vereinfacht werden zu:
-
-$q-\alpha \Delta T = 0$ oder $q = \alpha \Delta T$
-
+```math
+q-\alpha \Delta T = 0$ oder $q = \alpha \Delta T
+```
 dabei ist, <br>
 $q$: Wärmestrom <br>
 $\alpha$: Bauteileigenschaft aus Wärmeleitfähigkeit, Dichte und der spezifischen Wärmekapazität <br>
@@ -77,7 +79,6 @@ p4 --- p5 --- p6<br>
 |      |      |<br>
 p1 --- p2 --- p3
 </pre><br>
-<br><br>
 Das ganze sieht etwas komplizierter aus, jedoch sind beim genauen hinschauen immer nur zwei Punkte miteinander verbunden. p2 und p5 sind zwar 3 mal verbunden, was im vorherigen Beispiel auch kein Problem war, als p2 zwei mal verbunden war. <br>
 Für den Anfang betrachten wir mal nur die Punkte p1, p2, p4 und p5:
 ```math
@@ -126,7 +127,6 @@ p4 --- p5 --- p6<br>
 |    \ |    \ |<br>
 p1 --- p2 --- p3
 </pre><br>
-<br><br>
 Betrachten wir zuerst das dreieckige Element p1, p2, p4:<br>
 ```math
 \begin{Bmatrix} q_1 \\ q_2 \end{Bmatrix} = \frac{\alpha}{L_{12}} \cdot\begin{bmatrix} 1 & -1 \\ -1 & 1 \end{bmatrix} \cdot\begin{Bmatrix} T_1 \\ T_2 \end{Bmatrix}
