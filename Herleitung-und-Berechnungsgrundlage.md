@@ -8,7 +8,7 @@ Eine einfache Schreibweise der Gleichung ist:
 
 Das ganze kann für die Berechnung der Wärmebrücken nocheinmal vereinfacht werden, da bei den Wärmebrücken nach ISO 10211 keine zeitliche Veränderung betrachtet wird. Das System wird so betrachtet, als würden die Randbedingungen "unendlich" lange unverändert anliegen. Somit kann die Formel vereinfacht werden zu:
 ```math
-q-\alpha \Delta T = 0$ oder $q = \alpha \Delta T
+q-\alpha \cdot \Delta T = 0 oder q = \alpha \cdot \Delta T
 ```
 dabei ist, <br>
 $q$: Wärmestrom <br>
