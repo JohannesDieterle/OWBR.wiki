@@ -42,7 +42,7 @@ Berechnungsbeispiel:<br>
 Wird am Punkt p1 eine Temperatur von 20 °C, am Punkt p2 eine Temperatur von 0 °C und für das Bauteil eine erfundene Eigenschaft $\alpha = 1$ Watt/Kelvin angesetzt ergibt sich für $q_1$ ein Wärmestrom von 20 Watt und für $q_2$ -20 Watt. 
 
 
-## Beispiel 2
+### Beispiel 2
 Annahmen und Erleichterungen: Es wird ohne Übergangswiderstände gerechnet. Das Bauteil ist ein homogenes Bauteil und hat an allen Stellen die gleichen Eigenschaften. Diesmal wird das Bauteil mit 3 Punkten dargestellt, die miteinander verbunden sind. <br>
 Aussehen tut das sehr vereinfachte System so: 
 <br><br>
@@ -67,7 +67,7 @@ Diese zwei Gleichungen können wieder zu einer vereinfacht werden: <br>
 ```
 In der dargestellten Gleichung kann jede Temperatung an jedem Punkt bestimmt werden. Wichtig hierfür ist zu wissen, dass am mittleren Punkt p2 der Wärmestrom $q_2$ 0 ist. Das kann deshalb angenommen werden, da der Punkt die Wärme von dem einen Punkt zum nächsten nur weitergibt und selbst keine Wärme erzeugt. Erhält p1 eine Temperatur von 20 °C und p3 eine von 0 °C und wird wieder angenommen dass $\alpha = 1$ ist, ergibt sich für p2 eine Temperatur von 10 °C, was vollkommen Sinn ergibt, da dieser Punkt zwischen den zwei anderen liegt.
 
-## Beispiel 3
+### Beispiel 3
 Annahmen und Erleichterungen: Es wird ohne Übergangswiderstände gerechnet. Das Bauteil ist ein homogenes Bauteil und hat an allen Stellen die gleichen Eigenschaften. Diesmal wird das Bauteil aus 6 Punkten dargestellt, die miteinander verbunden sind. In diesem Beispiel wird das ganze um eine Dimension erweitert, so dass nun die 2-Dimensionale Berechnung beginnt.<br>
 Aussehen tut das vereinfachte System so: 
 <br><br>
@@ -116,7 +116,7 @@ Die dargestellte Gleichung beschreibt nun die Beziehung des viereckigen Elements
 Die Gleichung die wir hier sehen ist die globale Matrix für das aufgestellte System. Wichtig zu wissen, es handelt sich hierbei noch nicht um die Finite-Elemente-Methode (FEM), sondern um die Finite-Differenzen-Methode (FDM). Wie das System jetzt dargestellt ist, liefern beide das gleiche Ergebnis. Das funktioniert jedoch nur solange die Punkte alle untereinander im rechten Winkel zueinander stehen. Wir sind also limitiert auf Quadrate und Rechtecke. Eine rautenförmiges Element kann mit dem FDM nicht dargestellt werden. Für eine korrekte Anwendung als FEM, müsste für ein viereckiges Element nun mit dem Jacobi-Verfahren weitergearbeitet werden. <br>
 Da ich nicht wusste wie ich dieses Verfahren implementieren kann, habe ich meine Berechnung auf Dreiecken anstelle von Vierecken basiert. Bei Dreiecken besteht das Problem der Verzerrung nicht. Es müssen nur die Längen der einzelnen Verbindungen korrekt betrachtet werden und schon nutzt man die Finite-Elemente-Methode. 
 
-## Beispiel 4
+### Beispiel 4
 Annahmen und Erleichterungen: Es wird ohne Übergangswiderstände gerechnet. Das Bauteil ist ein homogenes Bauteil und hat an allen Stellen die gleichen Eigenschaften. Die Punkte aus dem letzten Beispiel werden nun anders und zwar in Dreiecke aufgeteilt. Ab jetzt spielt die Länge der Verbindungen eine Rolle.<br>
 Aussehen tut das vereinfachte System so: 
 <br><br>
