@@ -139,15 +139,15 @@ Betrachten wir zuerst das dreieckige Element p1, p2, p4:<br>
 \begin{Bmatrix} q_2 \\ q_4 \end{Bmatrix} = \frac{\alpha}{L_{24}} \cdot\begin{bmatrix} 1 & -1 \\ -1 & 1 \end{bmatrix} \cdot\begin{Bmatrix} T_2 \\ T_4 \end{Bmatrix}
 ```
 ```math
-\begin{Bmatrix} q_4 \\ q_1 \end{Bmatrix} = \frac{\alpha}{L_{41}} \cdot\begin{bmatrix} 1 & -1 \\ -1 & 1 \end{bmatrix} \cdot\begin{Bmatrix} T_4 \\ T_1 \end{Bmatrix}
+\begin{Bmatrix} q_1 \\ q_4 \end{Bmatrix} = \frac{\alpha}{L_{14}} \cdot\begin{bmatrix} 1 & -1 \\ -1 & 1 \end{bmatrix} \cdot\begin{Bmatrix} T_1 \\ T_4 \end{Bmatrix}
 ```
 
 ```math
 \begin{Bmatrix} q_1 \\ q_2 \\ q_4 \end{Bmatrix} =
 \begin{bmatrix}
-\frac{\alpha}{L_{12}}+\frac{\alpha}{L_{41}} & -\frac{\alpha}{L_{12}} & -\frac{\alpha}{L_{41}} \\
+\frac{\alpha}{L_{12}}+\frac{\alpha}{L_{14}} & -\frac{\alpha}{L_{12}} & -\frac{\alpha}{L_{14}} \\
 -\frac{\alpha}{L_{12}} & \frac{\alpha}{L_{12}}+\frac{\alpha}{L_{24}} & -\frac{\alpha}{L_{24}} \\
--\frac{\alpha}{L_{41}} & -\frac{\alpha}{L_{24}} & \frac{\alpha}{L_{41}}+\frac{\alpha}{L_{24}}
+-\frac{\alpha}{L_{14}} & -\frac{\alpha}{L_{24}} & \frac{\alpha}{L_{14}}+\frac{\alpha}{L_{24}}
 \end{bmatrix}
 \cdot
 \begin{Bmatrix} T_1 \\ T_2 \\ T_4 \end{Bmatrix}
